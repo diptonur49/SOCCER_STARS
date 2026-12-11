@@ -1,0 +1,15 @@
+
+# Compiled executables
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# IDE files
+.vscode/
+/RAYLIB/assets/sprites/flags/1.5 Permutation & Combination Oneshot Class.pdf
